@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fil">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>PautangPro: Utang Diary at Lending Tracker</title>
+<meta name="description" content="I-track ang pinautang mo, ang mga bayad, due date at kita. Offline, nasa phone mo lang ang data. Libreng Android app ng JRBG LABS.">
+<meta property="og:title" content="PautangPro: Utang Diary at Lending Tracker">
+<meta property="og:description" content="Pautang, bayad, due date at kita sa isang app. Offline at libre. Gawa ng JRBG LABS.">
+<meta property="og:image" content="og.png">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0f2347">
+<link rel="icon" href="img/icon.png">
+<style>
+:root{--navy:#0f2347;--navy2:#1b3566;--deep:#0a1730;--gold:#c9a227;--gold2:#f0cf5a;--ink:#e9eef8;--mute:#a9b4cc;--line:#24365e}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Manrope,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--deep);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:var(--gold2)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header.hero{background:radial-gradient(1200px 500px at 80% -10%,#2a4a8a55,transparent),linear-gradient(180deg,var(--navy),var(--deep));padding:56px 0 40px;border-bottom:1px solid var(--line)}
+.hgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}
+.brand{display:flex;align-items:center;gap:14px;margin-bottom:18px}.brand img{width:64px;height:64px;border-radius:16px;box-shadow:0 8px 24px #0006}
+.brand b{font-size:26px;font-weight:800;letter-spacing:-.01em}.brand small{display:block;color:var(--mute);font-size:14px;font-weight:600}
+h1{font-size:clamp(30px,5.2vw,48px);line-height:1.1;margin:0 0 14px;letter-spacing:-.02em;text-wrap:balance}h1 em{font-style:normal;color:var(--gold2)}
+.lead{font-size:18px;color:#cfd8ea;margin:0 0 24px;max-width:34em}
+.dl{display:inline-flex;align-items:center;gap:12px;background:var(--gold);color:#0f2347;font-weight:800;font-size:18px;padding:16px 24px;border-radius:14px;text-decoration:none;box-shadow:0 10px 30px #c9a22733}
+.dl:hover{background:var(--gold2)}.dl svg{width:24px;height:24px}
+.meta{margin-top:12px;color:var(--mute);font-size:14px}
+.phone{justify-self:center;width:min(300px,80vw);border-radius:34px;padding:10px;background:#050b18;box-shadow:0 30px 70px #000a,0 0 0 2px #2a3d66}.phone img{display:block;width:100%;border-radius:26px}
+section{padding:56px 0;border-bottom:1px solid var(--line)}
+h2{font-size:clamp(24px,3.6vw,32px);margin:0 0 8px;letter-spacing:-.01em}.sub{color:var(--mute);margin:0 0 28px}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.f{background:#0e1f40;border:1px solid var(--line);border-radius:18px;padding:20px}.f svg{width:30px;height:30px;color:var(--gold2)}.f h3{margin:10px 0 6px;font-size:17px}.f p{margin:0;color:#c2cbe0;font-size:15px}
+.shots{display:flex;gap:16px;overflow-x:auto;padding:4px 4px 16px;scroll-snap-type:x mandatory}.shots figure{margin:0;flex:none;width:230px;scroll-snap-align:start}.shots img{width:100%;border-radius:20px;border:1px solid var(--line);display:block}.shots figcaption{color:var(--mute);font-size:14px;margin-top:8px;text-align:center}
+ol.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:12px}
+ol.steps li{counter-increment:s;background:#0e1f40;border:1px solid var(--line);border-radius:16px;padding:16px 16px 16px 62px;position:relative}
+ol.steps li::before{content:counter(s);position:absolute;left:16px;top:14px;width:32px;height:32px;border-radius:50%;background:var(--gold);color:#0f2347;font-weight:800;display:grid;place-items:center}
+.note{background:#1a2b4f;border-left:4px solid var(--gold);padding:14px 16px;border-radius:10px;color:#d6deef;margin-top:16px}
+.priv{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.priv div{padding:14px 16px;border:1px solid var(--line);border-radius:14px}.priv b{color:var(--gold2)}
+footer{padding:36px 0 48px;text-align:center;color:var(--mute);font-size:14px}
+.jl{display:inline-flex;align-items:center;gap:10px;color:#e8d3a0;font-weight:800;font-size:18px;letter-spacing:.04em;text-decoration:none}.jl svg{width:40px;height:46px}
+.cta2{text-align:center}
+@media (max-width:760px){.hgrid{grid-template-columns:1fr}.phone{width:min(260px,72vw)}header.hero{padding-top:36px}.dl{width:100%;justify-content:center}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap hgrid">
+ <div>
+  <div class="brand"><img src="img/icon.png" alt="PautangPro icon"><div><b>PautangPro</b><small>Utang Diary at Lending Tracker</small></div></div>
+  <h1>Alam mo kung <em>sino ang may utang</em>, kailan ang bayad, at magkano ang kita mo.</h1>
+  <p class="lead">Para sa nagpapautang ng sariling pera o ng perang galing sa loan app. Itala ang pautang, singilin sa tamang araw, at makita agad kung kumikita ka o hindi.</p>
+  <a class="dl" id="dl" href="https://github.com/libraknows/pautangpro-download/releases/latest/download/PautangPro.apk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 3v12M6 10l6 6 6-6M4 20h16"/></svg>I-download para sa Android</a>
+  <div class="meta">Libre · Android 7 pataas · <span id="ver">v0.9</span> · Walang ads, walang sign-up</div>
+ </div>
+ <div class="phone"><img src="img/dashboard.jpg" alt="PautangPro dashboard"></div>
+</div></header>
+
+<section><div class="wrap">
+ <h2>Ano ang kaya nito</h2><p class="sub">Lahat ng kailangan mo sa pagpapautang, sa isang app.</p>
+ <div class="feat">
+  <div class="f"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7a2 2 0 0 1 2-2h12v3h2a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><h3>Sariling pera o loan app</h3><p>Hiwalay ang tala ng perang sarili mo at ng perang inutang mo sa app, para alam mo ang tunay na kita.</p></div>
+  <div class="f"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><h3>Due dates at paalala</h3><p>Buwanan, lingguhan, kada 2 linggo o sariling petsa. May paalala tuwing umaga kapag may sisingilin o babayaran.</p></div>
+  <div class="f"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M8 6h8M8 11h2M14 11h2M8 15h2M14 15h2"/></svg><h3>Smart Profit Checker</h3><p>Bago magpautang, makikita mo kung kikita ka, break-even, o malulugi, kasama ang singil ng loan app.</p></div>
+  <div class="f"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2h12v20l-3-2-3 2-3-2-3 2z"/><path d="M9 7h6M9 11h6"/></svg><h3>Resibo na may QR</h3><p>Resibo ng pautang at ng bayad, kasama ang lahat ng due date at ang GCash o Maya QR mo. I-share bilang larawan.</p></div>
+  <div class="f"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 20V10M10 20V4M15 20v-8M20 20v-5"/></svg><h3>Reports</h3><p>Koleksyon, kita, gastos at overdue, mula araw-araw hanggang taunan.</p></div>
+  <div class="f"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><h3>PIN at fingerprint</h3><p>Naka-lock ang app. May backup at restore para hindi mawala ang tala mo.</p></div>
+ </div>
+</div></section>
+
+<section><div class="wrap">
+ <h2>Silipin ang app</h2><p class="sub">English o Filipino. Navy at ginto o berde. Light o dark.</p>
+ <div class="shots">
+  <figure><img src="img/dashboard.jpg" alt="Dashboard" loading="lazy"><figcaption>Dashboard</figcaption></figure>
+  <figure><img src="img/loans.jpg" alt="Listahan ng pautang" loading="lazy"><figcaption>Mga pautang</figcaption></figure>
+  <figure><img src="img/collections.jpg" alt="Koleksyon" loading="lazy"><figcaption>Koleksyon</figcaption></figure>
+  <figure><img src="img/loanapps.jpg" alt="Loan apps" loading="lazy"><figcaption>Loan apps</figcaption></figure>
+  <figure><img src="img/receipt.jpg" alt="Resibo ng pautang" loading="lazy"><figcaption>Resibo para sa borrower</figcaption></figure>
+ </div>
+</div></section>
+
+<section id="install"><div class="wrap">
+ <h2>Paano i-install</h2><p class="sub">Mga 1 minuto lang.</p>
+ <ol class="steps">
+  <li>Pindutin ang <b>I-download para sa Android</b> sa itaas. Hintayin matapos ang download.</li>
+  <li>Buksan ang <b>PautangPro.apk</b> mula sa notification o sa Downloads.</li>
+  <li>Kapag sinabing hindi pinapayagan ang "unknown apps", pindutin ang <b>Settings</b>, i-on ang <b>Allow from this source</b>, at bumalik.</li>
+  <li>Pindutin ang <b>Install</b>. Kapag may babala ang Play Protect, piliin ang <b>Install anyway</b>.</li>
+  <li>Buksan ang app, basahin ang Terms, at magsimula. May sample data para masubukan mo muna.</li>
+ </ol>
+ <div class="note">Hindi pa ito nasa Play Store, kaya may babala ang Android. Normal iyon sa mga app na direktang dina-download. Para mag-update, i-download lang ulit at i-install sa ibabaw ng luma. Hindi mawawala ang data mo.</div>
+</div></section>
+
+<section><div class="wrap">
+ <h2>Ang data mo, sa phone mo lang</h2><p class="sub">Walang account, walang cloud.</p>
+ <div class="priv">
+  <div><b>Offline</b><br>Gumagana kahit walang internet.</div>
+  <div><b>Pribado</b><br>Hindi ipinapadala kahit saan ang tala mo. Ikaw lang ang may hawak.</div>
+  <div><b>Walang password ng loan app</b><br>Hindi hinihingi at hindi iniimbak ang password, OTP o MPIN mo.</div>
+  <div><b>Backup</b><br>I-export ang backup file at i-restore kahit kailan.</div>
+ </div>
+</div></section>
+
+<section class="cta2"><div class="wrap">
+ <h2>Subukan na</h2><p class="sub">Libre, at ikaw ang may kontrol sa data mo.</p>
+ <a class="dl" href="https://github.com/libraknows/pautangpro-download/releases/latest/download/PautangPro.apk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 3v12M6 10l6 6 6-6M4 20h16"/></svg>I-download ang PautangPro</a>
+</div></section>
+
+<footer><div class="wrap">
+ <a class="jl" href="#" aria-label="JRBG LABS"><svg viewBox="44 43 82 94" aria-hidden="true"><polygon points="85,45 124,67.5 124,112.5 85,135 46,112.5 46,67.5" fill="#0F2A22" stroke="#C9A24B" stroke-width="4"/><path d="M74 68H96M78 68V82L68 108Q67 115 74 115H96Q103 115 102 108L92 82V68" fill="none" stroke="#E8D3A0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M71 100H99L102 108Q103 115 96 115H74Q67 115 68 108Z" fill="#C9A24B"/><circle cx="82" cy="92" r="3" fill="#C9A24B"/><circle cx="89" cy="86" r="2.4" fill="#C9A24B"/></svg><span>Made by: JRBG LABS<sup style="font-size:.6em">™</sup></span></a>
+ <p>© 2026 JRBG LABS. PautangPro ay personal na tala ng pautang. Hindi ito lending company at hindi nagpapautang.</p>
+</div></footer>
+</body>
+</html>
